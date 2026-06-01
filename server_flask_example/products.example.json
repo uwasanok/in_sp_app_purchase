@@ -1,0 +1,32 @@
+{
+  "com.example.app.android.sub_plus": {
+    "type": "subscription",
+    "name": "Plus",
+    "entitlements": {
+      "tier": "plus",
+      "monthly_messages": 3000
+    }
+  },
+  "com.example.app.android.points_small": {
+    "type": "consumable",
+    "name": "Small points pack",
+    "entitlements": {
+      "points": 500
+    }
+  },
+  "com.example.app.ios.sub_plus": {
+    "type": "subscription",
+    "name": "Plus",
+    "entitlements": {
+      "tier": "plus",
+      "monthly_messages": 3000
+    }
+  },
+  "com.example.app.ios.points_small": {
+    "type": "consumable",
+    "name": "Small points pack",
+    "entitlements": {
+      "points": 500
+    }
+  }
+}
